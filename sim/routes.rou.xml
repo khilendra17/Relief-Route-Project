@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  RELIEF-ROUTE — Convoy Routes
+  Generated from randomTrips.py (seed 42) + duarouter resolved edge sequences.
+  3 relief convoy vehicles with different cargo types and staggered departures.
+-->
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+
+    <!-- ── Vehicle Types (Relief Convoys) ──────────────────────────────── -->
+    <vType id="convoy_insulin" vClass="passenger" color="255,50,50"
+           maxSpeed="16.67" length="7.0" minGap="3.0"
+           accel="2.0" decel="4.5" sigma="0.3">
+        <param key="cargo_type" value="insulin"/>
+        <param key="urgency_score" value="10"/>
+    </vType>
+
+    <vType id="convoy_blood" vClass="passenger" color="255,165,0"
+           maxSpeed="16.67" length="7.0" minGap="3.0"
+           accel="2.0" decel="4.5" sigma="0.3">
+        <param key="cargo_type" value="blood"/>
+        <param key="urgency_score" value="8"/>
+    </vType>
+
+    <vType id="convoy_water" vClass="passenger" color="0,200,200"
+           maxSpeed="13.89" length="8.0" minGap="3.5"
+           accel="1.8" decel="4.0" sigma="0.3">
+        <param key="cargo_type" value="water"/>
+        <param key="urgency_score" value="3"/>
+    </vType>
+
+    <!-- ── Routes (validated connected edge sequences) ─────────────────── -->
+    <route id="route_insulin" edges="157587546#0 51189491#2 -157587548#2 -157587548#1 -157587548#0 157587544#0 157587544#1 157587544#2 157587544#3 157587544#4 157587544#5 -1101005633#1 -1101005633#0"/>
+
+    <route id="route_blood" edges="-510355609#3 510355609#3 510355609#4 -1135602111#2 -1135602111#1 -1135602111#0 -44641222#6 -44641222#5 -44641222#4 -44641222#3 510355586#0 -510355586#0"/>
+
+    <route id="route_water" edges="51189494#4 51189494#5 51189494#6 51189494#7 261074454#1 -1233234196 -1303689075"/>
+
+    <!-- ── Convoy Vehicles ─────────────────────────────────────────────── -->
+    <vehicle id="relief_insulin" type="convoy_insulin" depart="0.00" route="route_insulin"/>
+    <vehicle id="relief_blood"   type="convoy_blood"   depart="5.00" route="route_blood"/>
+    <vehicle id="relief_water"   type="convoy_water"   depart="10.00" route="route_water"/>
+
+</routes>

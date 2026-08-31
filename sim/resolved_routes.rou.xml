@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-08-30T18:01:09.956666+05:30 by Eclipse SUMO duarouter 1.27.1
+<duarouterConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="backend\data\guwahati.net.xml"/>
+        <route-files value="sim\trips.trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="sim\resolved_routes.rou.xml"/>
+    </output>
+
+    <report>
+        <no-warnings value="true"/>
+        <ignore-errors value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</duarouterConfiguration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vehicle id="0" depart="0.00">
+        <route edges="157587546#0 51189491#2 -157587548#2 -157587548#1 -157587548#0 157587544#0 157587544#1 157587544#2 157587544#3 157587544#4 157587544#5 -1101005633#1 -1101005633#0"/>
+    </vehicle>
+    <vehicle id="1" depart="3.00">
+        <route edges="-510355609#3 510355609#3 510355609#4 -1135602111#2 -1135602111#1 -1135602111#0 -44641222#6 -44641222#5 -44641222#4 -44641222#3 510355586#0 -510355586#0"/>
+    </vehicle>
+    <vehicle id="2" depart="6.00">
+        <route edges="51189494#4 51189494#5 51189494#6 51189494#7 261074454#1 -1233234196 -1303689075"/>
+    </vehicle>
+    <vehicle id="3" depart="9.00">
+        <route edges="-715329088 -261074445#3 -261074445#2 -261074445#1 -261074445#0 -157587544#6 -157587544#5 261074446#0 261074446#1 -1105423329"/>
+    </vehicle>
+</routes>

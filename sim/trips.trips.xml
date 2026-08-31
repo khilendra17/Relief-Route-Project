@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-08-30 18:00:57.366156 by Eclipse SUMO randomTrips.py v1_27_1+0000-7717f2379d9
+<configuration>
+    <net-file value="backend\data\guwahati.net.xml"/>
+    <output-trip-file value="sim\trips.trips.xml"/>
+    <end value="10.0"/>
+    <period value="3.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <trip id="0" depart="0.00" from="157587546#0" to="-1101005633#0"/>
+    <trip id="1" depart="3.00" from="-510355609#3" to="-510355586#0"/>
+    <trip id="2" depart="6.00" from="51189494#4" to="-1303689075"/>
+    <trip id="3" depart="9.00" from="-715329088" to="-1105423329"/>
+</routes>

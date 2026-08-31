@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-08-30T18:01:50.207694+05:30 by Eclipse SUMO sumo 1.27.1
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="sim/../backend/data/guwahati.net.xml"/>
+        <route-files value="sim/routes.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="sim/tripinfo.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+    </time>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</sumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="relief_water" depart="10.00" departLane="51189494#4_0" departPos="4.48" departSpeed="13.89" departDelay="0.00" arrival="49.00" arrivalLane="-1303689075_0" arrivalPos="49.88" arrivalSpeed="13.66" duration="39.00" routeLength="456.70" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="4.78" rerouteNo="0" devices="tripinfo_relief_water" vType="convoy_water" speedFactor="1.01" vaporized=""/>
+    <tripinfo id="relief_blood" depart="5.00" departLane="-510355609#3_0" departPos="7.10" departSpeed="9.57" departDelay="0.00" arrival="72.00" arrivalLane="-510355586#0_0" arrivalPos="25.24" arrivalSpeed="10.08" duration="67.00" routeLength="687.43" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="14.30" rerouteNo="0" devices="tripinfo_relief_blood" vType="convoy_blood" speedFactor="0.94" vaporized=""/>
+    <tripinfo id="relief_insulin" depart="0.00" departLane="157587546#0_0" departPos="7.10" departSpeed="13.89" departDelay="0.00" arrival="90.00" arrivalLane="-1101005633#0_0" arrivalPos="85.51" arrivalSpeed="14.30" duration="90.00" routeLength="1220.69" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="10.74" rerouteNo="0" devices="tripinfo_relief_insulin" vType="convoy_insulin" speedFactor="1.06" vaporized=""/>
+</tripinfos>
