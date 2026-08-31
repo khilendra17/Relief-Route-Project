@@ -1,0 +1,47 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# RELIEF-ROUTE — Docker Compose (Phase 0)
+#
+# Services:
+#   db      — PostgreSQL 16 + PostGIS 3.4 (+ pgRouting via apt in Phase 1)
+#   backend — FastAPI dev server
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+  # ── PostgreSQL + PostGIS ──────────────────────────────────────────────────
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: relief_route_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: relief_route
+      POSTGRES_USER: relief
+      POSTGRES_PASSWORD: relief_pass
+    ports:
+      - "5433:5432"    # Host 5433 → Container 5432 (avoids conflict with local PG)
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U relief -d relief_route"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # ── FastAPI Backend ───────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: relief_route_backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://relief:relief_pass@db:5432/relief_route
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app          # hot-reload during development
+
+volumes:
+  pgdata:
