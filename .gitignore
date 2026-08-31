@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Excluded folders per prompt spec
+frontend/
+ml/
+graphhopper/
+
+# Environment
+.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Docker & Data
+pgdata/
+*.osm.pbf
+
+# OS
+.DS_Store
+Thumbs.db
